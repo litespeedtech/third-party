@@ -10,7 +10,7 @@ if [ ! -d "isa-l" ]; then
 fi
 cd isa-l
 git reset --hard
-git checkout v2.31.0
+git checkout v2.32.1
 
 ./autogen.sh
 #CFLAGS="-O0 -g" ./configure --prefix=$PREFIX --enable-shared=no --enable-debug=yes
