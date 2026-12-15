@@ -9,7 +9,7 @@ git clone https://github.com/libexpat/libexpat.git
 
 cd libexpat
 
-git checkout R_2_2_9
+git checkout R_2_11_0
 cd expat
 
 rm -rf build
