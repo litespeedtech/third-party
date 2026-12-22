@@ -18,7 +18,7 @@ cd ModSecurity
 git reset --hard
 git checkout -b v3/master origin/v3/master
 git pull
-git checkout v3.0.18
+git checkout v3.0.19
 
 export PATH=/home/build/tools/bin/:$PATH
 # aclocal under /home/build/tools does not search /usr/share/aclocal, so
