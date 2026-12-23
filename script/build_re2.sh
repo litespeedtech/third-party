@@ -16,7 +16,7 @@ if [ ! -d "build" ]; then
 fi
 cd build
 #cmake -DABSL_BUILD_TESTING=ON -DABSL_USE_GOOGLETEST_HEAD=ON -DCMAKE_CXX_STANDARD=14 ..
-cmake -DCMAKE_CXX_STANDARD=14 .. -DCMAKE_INSTALL_PREFIX=../../..
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_STANDARD=14 .. -DCMAKE_INSTALL_PREFIX=../../..
 cmake --build . --target install
 #ctest
 cd ..
@@ -53,7 +53,7 @@ if [ ! -d "build" ]; then
     mkdir build
 fi
 cd build
-cmake .. -DCMAKE_PREFIX_PATH=../../.. -DCMAKE_INSTALL_PREFIX=../../..
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=../../.. -DCMAKE_INSTALL_PREFIX=../../..
 cmake --build . --target install
 
 cd ..
